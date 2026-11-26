@@ -1,0 +1,13 @@
+[package]
+name = "triads_songs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Generate printable guitar fretboard diagrams for chord progressions"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+lopdf = "0.38"
+thiserror = "1"
